@@ -1,0 +1,4 @@
+delivery_id,address,load_units,service_minutes,window_start,window_end
+D001,100 Example Street,8,10,2027-01-15 09:00,2027-01-15 12:00
+D002,200 Example Street,3,15,2027-01-15 10:00,2027-01-15 14:00
+D003,300 Example Street,2,10,2027-01-15 09:00,2027-01-15 15:00
