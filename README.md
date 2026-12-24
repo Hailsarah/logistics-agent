@@ -36,7 +36,4 @@ Enter a schedule filename, such as `fixed_schedule_20261206_201554_966468.csv`, 
 
 This is a work in progress using fictional addresses and travel times. **Do not use it for dispatch.** It currently assumes one depot; real road data and multiple branches are planned but not yet implemented. The AI assistant only reads a schedule; it cannot plan or change routes.
 
-## Requirement
-
-ortools==9.15.6755
 
